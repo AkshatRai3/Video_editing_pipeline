@@ -8,3 +8,4 @@ python-dotenv==1.2.4
 tqdm==4.70.2
 typing-extensions==4.16.0
 typing-inspection==0.4.5
+scenedetect[opencv]>=0.6.4
